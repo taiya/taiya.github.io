@@ -82,6 +82,7 @@
     "arxiv": "https://arxiv.org/abs/2611.02857",
     "homepage": "https://ubc-vision.github.io/solv3r/",
     "source": "https://github.com/ubc-vision/solv3r",
+    "icon": "/pubs/kwak2027solv3r.mov",
     "authors": [
       "Jeong-gi Kwak",
       "Andrea Tagliasacchi",
