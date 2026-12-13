@@ -83,16 +83,16 @@
         "NSERC Canada Graduate Scholarship"
       ]
     },
-    {
-      "name": "Lily Goli",
-      "degree": "PhD student (graduating soon!)",
-      "time": "2021-",
-      "currently": "UofT",
-      "coadvisors": "Prof. Alec Jacobson",
-      "homepage": "https://lilygoli.github.io"
-    }
   ],
   "alumni": [
+    {
+      "name": "Lily Goli",
+      "degree": "PhD",
+      "time": "2021-2026",
+      "currently": "Wayve Labs",
+      "coadvisors": "Prof. Alec Jacobson",
+      "homepage": "https://lilygoli.github.io"
+    },
     {
       "name": "Anastasia Tkach",
       "degree": "PhD",
