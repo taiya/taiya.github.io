@@ -339,6 +339,11 @@ reddish { color:#E65C5C; }
   background-color: white;
 }
 
+/* fill the box so sub-pixel rounding can't expose the white background */
+video.publication_image {
+  object-fit: cover;
+}
+
 .publication_venue, .publication_authors, .publication_links{
   padding-top: .5em;
 }
