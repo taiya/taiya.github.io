@@ -153,6 +153,8 @@
     "title": "CHOP: Convex Hierarchies for Optimal Partitioning",
     "year": "2027",
     "arxiv": "",
+    "homepage": "https://dev.xenology.ai/public/fd234d34",
+    "icon": "/pubs/safaee2027chop.mov",
     "authors": [
       "Mehdi Safaee",
       "Andrea Tagliasacchi",
