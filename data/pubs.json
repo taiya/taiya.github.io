@@ -198,6 +198,26 @@
     ]
   },
   {
+    "type": "arxiv",
+    "key": "li2026robocloth",
+    "venue": "arXiv preprint",
+    "special": "arXiv'26",
+    "title": "RoboCloth: A Large-Scale Real Cloth Material Dataset for Neural Reflectance Reconstruction",
+    "year": "2026",
+    "arxiv": "https://arxiv.org/abs/2610.21090",
+    "homepage": "https://theialab.github.io/robocloth/",
+    "icon": "/pubs/li2026robocloth.mov",
+    "source": "https://github.com/theialab/robocloth",
+    "datasets": "https://huggingface.co/datasets/theialab/RoboCloth",
+    "authors": [
+      "Zhen (Colin) Li",
+      "Haoran Qin",
+      "Francesco Di Sario",
+      "Daniel Rebain",
+      "Andrea Tagliasacchi"
+    ]
+  },
+  {
     "type": "journal",
     "key": "xie2026switchsplat",
     "venue": "ACM Transactions on Graphics (Proc. SIGGRAPH Asia)",
