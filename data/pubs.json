@@ -1,37 +1,6 @@
 [
   {
     "type": "arxiv",
-    "key": "foroutan2027omnitap",
-    "venue": "arXiv preprint",
-    "special": "arXiv",
-    "title": "OmniTAP: Point Tracking in 360° Video in the Wild",
-    "year": "2027",
-    "authors": [
-      "Yalda Foroutan",
-      "Francesco Di Sario",
-      "Yizheng Xie",
-      "Lily Goli",
-      "Daniel Rebain",
-      "Marco Grangetto",
-      "Andrea Tagliasacchi"
-    ]
-  },
-  {
-    "type": "arxiv",
-    "key": "taktasheva2027paceyourtokens",
-    "venue": "arXiv preprint",
-    "special": "arXiv",
-    "title": "Pace Your Tokens: Efficient Embodied Search in Open-world Indoor Scenes",
-    "year": "2027",
-    "authors": [
-      "Maria Taktasheva",
-      "Lily Goli",
-      "Andrea Tagliasacchi",
-      "Niloy Mitra"
-    ]
-  },
-  {
-    "type": "arxiv",
     "key": "govindarajan2027powerfoam",
     "venue": "arXiv preprint",
     "special": "arXiv",
@@ -93,23 +62,6 @@
   },
   {
     "type": "arxiv",
-    "key": "goli2027gazer",
-    "venue": "arXiv preprint",
-    "special": "arXiv",
-    "title": "Gazer: Generating Coherent Views around a Shared 360° Context",
-    "year": "2027",
-    "authors": [
-      "Lily Goli",
-      "Aryan Mikaeili",
-      "Kacper Kazaniecki",
-      "Gabriel",
-      "Daniel Rebain",
-      "Shrisudhan Govindarajan",
-      "Andrea Tagliasacchi"
-    ]
-  },
-  {
-    "type": "arxiv",
     "key": "figueroa2027jade",
     "venue": "arXiv preprint",
     "special": "arXiv",
@@ -123,22 +75,6 @@
       "Manny Ko",
       "Andrea Tagliasacchi",
       "Daniel Cremers"
-    ]
-  },
-  {
-    "type": "arxiv",
-    "key": "vora2027powercar",
-    "venue": "arXiv preprint",
-    "special": "arXiv",
-    "title": "PowerCAR: Power Diagrams for Convex Approximate Reconstruction",
-    "year": "2027",
-    "authors": [
-      "Aditya Vora",
-      "Maksim Vernikovskiy",
-      "Guangda Ji",
-      "Andrea Tagliasacchi",
-      "Shrisudhan Govindarajan",
-      "Hao Richard Zhang"
     ]
   },
   {
@@ -174,6 +110,112 @@
       "Alec Jacobson",
       "Andrea Tagliasacchi",
       "Angjoo Kanazawa"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "foroutan2027omnitap",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "OmniTAP: Point Tracking in 360° Video in the Wild",
+    "year": "2027",
+    "authors": [
+      "Yalda Foroutan",
+      "Francesco Di Sario",
+      "Yizheng Xie",
+      "Lily Goli",
+      "Daniel Rebain",
+      "Marco Grangetto",
+      "Andrea Tagliasacchi"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "taktasheva2027paceyourtokens",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "Pace Your Tokens: Efficient Embodied Search in Open-world Indoor Scenes",
+    "year": "2027",
+    "authors": [
+      "Maria Taktasheva",
+      "Lily Goli",
+      "Andrea Tagliasacchi",
+      "Niloy Mitra"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "goli2027gazer",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "Gazer: Generating Coherent Views around a Shared 360° Context",
+    "year": "2027",
+    "authors": [
+      "Lily Goli",
+      "Aryan Mikaeili",
+      "Kacper Kazaniecki",
+      "Gabriel",
+      "Daniel Rebain",
+      "Shrisudhan Govindarajan",
+      "Andrea Tagliasacchi"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "vora2027powercar",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "PowerCAR: Power Diagrams for Convex Approximate Reconstruction",
+    "year": "2027",
+    "authors": [
+      "Aditya Vora",
+      "Maksim Vernikovskiy",
+      "Guangda Ji",
+      "Andrea Tagliasacchi",
+      "Shrisudhan Govindarajan",
+      "Hao Richard Zhang"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "foroutan2026fullcircle",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "FullCircle: Effortless 3D Reconstruction from Casual 360° Captures",
+    "year": "2026",
+    "arxiv": "https://arxiv.org/abs/2603.22572",
+    "homepage": "https://theialab.github.io/fullcircle/",
+    "source": "https://github.com/theialab/fullcircle",
+    "icon": "/pubs/foroutan2026fullcircle.mov",
+    "authors": [
+      "Yalda Foroutan",
+      "Ipek Oztas",
+      "Daniel Rebain",
+      "Aysegul Dundar",
+      "Kwang Moo Yi",
+      "Lily Goli",
+      "Andrea Tagliasacchi"
+    ]
+  },
+  {
+    "type": "journal",
+    "key": "xie2026switchsplat",
+    "venue": "ACM Transactions on Graphics (Proc. SIGGRAPH Asia)",
+    "special": "SIGA'26",
+    "title": "SwitchSplat: Learning Discrete Object States from Casually Captured Scenes",
+    "year": "2026",
+    "arxiv": "https://arxiv.org/abs/2610.24812",
+    "homepage": "https://switchsplat.github.io/",
+    "icon": "/pubs/xie2026switchsplat.mov",
+    "source": "https://github.com/theialab/switchsplat",
+    "datasets": "https://huggingface.co/datasets/xieyizheng/switchsplat",
+    "authors": [
+      "Yizheng Xie",
+      "Yalda Foroutan",
+      "George Shramko",
+      "Daniel Rebain",
+      "Shrisudhan Govindarajan",
+      "Andrea Tagliasacchi"
     ]
   },
   {
@@ -229,7 +271,7 @@
     "key": "wu2026anything360",
     "venue": "European Conference on Computer Vision (ECCV)",
     "special": "ECCV'26",
-    "title": "360Anything: Geometry-Free Lifting of Images and Videos to 360\u00b0",
+    "title": "360Anything: Geometry-Free Lifting of Images and Videos to 360°",
     "year": "2026",
     "arxiv": "https://arxiv.org/abs/2601.16192",
     "homepage": "https://360anything.github.io/",
@@ -248,7 +290,7 @@
     "key": "sabour2025orbit",
     "venue": "Computer Vision and Pattern Recognition (CVPR)",
     "special": "CVPR'26",
-    "title": "ORBIT: Benchmarking SfM in the Wild with 360\u00b0 Video",
+    "title": "ORBIT: Benchmarking SfM in the Wild with 360° Video",
     "year": "2026",
     "arxiv": "https://arxiv.org/abs/2608.22039",
     "homepage": "https://orbit-sfm.github.io/",
@@ -1824,7 +1866,7 @@
       "Abhimitra Meka",
       "Christian Haene",
       "Rohit Pandey",
-      "Michael Zollh\u00f6fer",
+      "Michael Zollhöfer",
       "Sean Fanello",
       "Graham Fyffe",
       "Adarsh Kowdle",
