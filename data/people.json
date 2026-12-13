@@ -94,12 +94,52 @@
       "homepage": "https://lilygoli.github.io"
     },
     {
-      "name": "Anastasia Tkach",
+      "name": "Sherwin Bahmani",
       "degree": "PhD",
-      "time": "2014-2018",
-      "currently": "Software Engineer, Facebook Reality Labs",
-      "coadvisors": "Prof. Mark Pauly",
-      "homepage": "https://scholar.google.com/citations?user=hc35dk4AAAAJ&hl=en"
+      "time": "2023-2026",
+      "currently": "Google DeepMind",
+      "coadvisors": "Prof. David Lindell",
+      "homepage": "https://sherwinbahmani.github.io"
+    },
+    {
+      "name": "Sara Sabour",
+      "degree": "PhD",
+      "time": "2021-2025",
+      "coadvisors": "Prof. Fleet, Prof. Hinton",
+      "currently": "Google DeepMind",
+      "homepage": "https://research.google/people/105557"
+    },
+    {
+      "name": "Shakiba Kheradmand",
+      "degree": "PhD",
+      "time": "2022-2025",
+      "currently": "Impossible Inc.",
+      "coadvisors": "Prof. Kwang Moo Yi",
+      "homepage": "https://shakibakh.github.io"
+    },
+    {
+      "name": "Weiwei Sun",
+      "degree": "PhD",
+      "time": "2020-2024",
+      "currently": "Research Scientist, Amazon",
+      "coadvisors": "Prof. Kwang Moo Yi",
+      "homepage": "https://wsunid.github.io"
+    },
+    {
+      "name": "Gopal Sharma",
+      "degree": "Postdoc",
+      "time": "2022-2024",
+      "currently": "Research Scientist, Samsung",
+      "coadvisors": "Prof. Kwang Moo Yi",
+      "homepage": "https://hippogriff.github.io"
+    },
+    {
+      "name": "Boyang Deng",
+      "degree": "Google Brain Resident",
+      "time": "2020-2021",
+      "currently": "Research Scientist, Waymo",
+      "coadvisors": "Prof. Geoffrey Hinton",
+      "homepage": "https://boyangdeng.com"
     },
     {
       "name": "Baptiste Angles",
@@ -126,52 +166,12 @@
       "homepage": "http://drebain.com"
     },
     {
-      "name": "Boyang Deng",
-      "degree": "Google Brain Resident",
-      "time": "2020-2021",
-      "currently": "Research Scientist, Waymo",
-      "coadvisors": "Prof. Geoffrey Hinton",
-      "homepage": "https://boyangdeng.com"
-    },
-    {
-      "name": "Weiwei Sun",
+      "name": "Anastasia Tkach",
       "degree": "PhD",
-      "time": "2020-2024",
-      "currently": "Research Scientist, Amazon",
-      "coadvisors": "Prof. Kwang Moo Yi",
-      "homepage": "https://wsunid.github.io"
-    },
-    {
-      "name": "Gopal Sharma",
-      "degree": "Postdoc",
-      "time": "2022-2024",
-      "currently": "Research Scientist, Samsung",
-      "coadvisors": "Prof. Kwang Moo Yi",
-      "homepage": "https://hippogriff.github.io"
-    },
-    {
-      "name": "Sara Sabour",
-      "degree": "PhD",
-      "time": "2021-2025",
-      "coadvisors": "Prof. Fleet, Prof. Hinton",
-      "currently": "Google DeepMind",
-      "homepage": "https://research.google/people/105557"
-    },
-    {
-      "name": "Shakiba Kheradmand",
-      "degree": "PhD",
-      "time": "2022-2025",
-      "currently": "Impossible Inc.",
-      "coadvisors": "Prof. Kwang Moo Yi",
-      "homepage": "https://shakibakh.github.io"
-    },
-    {
-      "name": "Sherwin Bahmani",
-      "degree": "PhD",
-      "time": "2023-2026",
-      "currently": "Google DeepMind",
-      "coadvisors": "Prof. David Lindell",
-      "homepage": "https://sherwinbahmani.github.io"
+      "time": "2014-2018",
+      "currently": "Software Engineer, Facebook Reality Labs",
+      "coadvisors": "Prof. Mark Pauly",
+      "homepage": "https://scholar.google.com/citations?user=hc35dk4AAAAJ&hl=en"
     }
   ]
 }
