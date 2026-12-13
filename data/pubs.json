@@ -177,36 +177,15 @@
     ]
   },
   {
-    "type": "arxiv",
-    "key": "foroutan2026fullcircle",
-    "venue": "arXiv preprint",
-    "special": "arXiv'26",
-    "title": "FullCircle: Effortless 3D Reconstruction from Casual 360° Captures",
-    "year": "2026",
-    "arxiv": "https://arxiv.org/abs/2603.22572",
-    "homepage": "https://theialab.github.io/fullcircle/",
-    "source": "https://github.com/theialab/fullcircle",
-    "icon": "/pubs/foroutan2026fullcircle.mov",
-    "authors": [
-      "Yalda Foroutan",
-      "Ipek Oztas",
-      "Daniel Rebain",
-      "Aysegul Dundar",
-      "Kwang Moo Yi",
-      "Lily Goli",
-      "Andrea Tagliasacchi"
-    ]
-  },
-  {
-    "type": "arxiv",
-    "key": "li2026robocloth",
-    "venue": "arXiv preprint",
-    "special": "arXiv'26",
+    "type": "conference",
+    "key": "li2027robocloth",
+    "venue": "International Conference on 3D Vision (3DV)",
+    "special": "3DV'27",
     "title": "RoboCloth: A Large-Scale Real Cloth Material Dataset for Neural Reflectance Reconstruction",
-    "year": "2026",
+    "year": "2027",
     "arxiv": "https://arxiv.org/abs/2610.21090",
     "homepage": "https://theialab.github.io/robocloth/",
-    "icon": "/pubs/li2026robocloth.mov",
+    "icon": "/pubs/li2027robocloth.mov",
     "source": "https://github.com/theialab/robocloth",
     "datasets": "https://huggingface.co/datasets/theialab/RoboCloth",
     "authors": [
@@ -235,6 +214,27 @@
       "George Shramko",
       "Daniel Rebain",
       "Shrisudhan Govindarajan",
+      "Andrea Tagliasacchi"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "foroutan2026fullcircle",
+    "venue": "arXiv preprint",
+    "special": "arXiv'26",
+    "title": "FullCircle: Effortless 3D Reconstruction from Casual 360° Captures",
+    "year": "2026",
+    "arxiv": "https://arxiv.org/abs/2603.22572",
+    "homepage": "https://theialab.github.io/fullcircle/",
+    "source": "https://github.com/theialab/fullcircle",
+    "icon": "/pubs/foroutan2026fullcircle.mov",
+    "authors": [
+      "Yalda Foroutan",
+      "Ipek Oztas",
+      "Daniel Rebain",
+      "Aysegul Dundar",
+      "Kwang Moo Yi",
+      "Lily Goli",
       "Andrea Tagliasacchi"
     ]
   },
