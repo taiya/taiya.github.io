@@ -1,5 +1,179 @@
 [
   {
+    "type": "arxiv",
+    "key": "foroutan2027omnitap",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "OmniTAP: Point Tracking in 360° Video in the Wild",
+    "year": "2027",
+    "arxiv": "",
+    "authors": [
+      "Yalda Foroutan",
+      "Francesco Di Sario",
+      "Yizheng Xie",
+      "Lily Goli",
+      "Daniel Rebain",
+      "Marco Grangetto",
+      "Andrea Tagliasacchi"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "taktasheva2027paceyourtokens",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "Pace Your Tokens: Efficient Embodied Search in Open-world Indoor Scenes",
+    "year": "2027",
+    "arxiv": "",
+    "authors": [
+      "Maria Taktasheva",
+      "Lily Goli",
+      "Andrea Tagliasacchi",
+      "Niloy Mitra"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "govindarajan2027powerfoam",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "Power Foam: Unifying Real-Time Differentiable Ray Tracing and Rasterization",
+    "year": "2027",
+    "arxiv": "https://arxiv.org/abs/2604.24994",
+    "homepage": "https://powerfoam.github.io/",
+    "source": "https://github.com/theialab/powerfoam",
+    "authors": [
+      "Shrisudhan Govindarajan",
+      "Daniel Rebain",
+      "George Shramko",
+      "Dor Verbin",
+      "Kwang Moo Yi",
+      "Anish Prabhu",
+      "Andrea Tagliasacchi"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "shramko2027spaghetti",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "Spaghetti Splatting: Differentiating Curvilinear Dirac Masses via Convolution",
+    "year": "2027",
+    "arxiv": "https://arxiv.org/abs/2611.12716",
+    "homepage": "https://spaghetti-splatting.github.io/",
+    "source": "https://github.com/theialab/spaghetti-splatting",
+    "authors": [
+      "George Shramko",
+      "Shrisudhan Govindarajan",
+      "Rudy Lam",
+      "Yizheng Xie",
+      "Daniel Rebain",
+      "David B. Lindell",
+      "Andrea Tagliasacchi"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "kwak2027solv3r",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "Solv3R: 3D Looped Transformer as a Multi-view Solver",
+    "year": "2027",
+    "arxiv": "https://arxiv.org/abs/2611.02857",
+    "homepage": "https://ubc-vision.github.io/solv3r/",
+    "source": "https://github.com/ubc-vision/solv3r",
+    "authors": [
+      "Jeong-gi Kwak",
+      "Andrea Tagliasacchi",
+      "Sho Kagami",
+      "Yuki Ono",
+      "Kwang Moo Yi"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "goli2027gazer",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "Gazer: Generating Coherent Views around a Shared 360° Context",
+    "year": "2027",
+    "arxiv": "",
+    "authors": [
+      "Lily Goli",
+      "Aryan Mikaeili",
+      "Kacper Kazaniecki",
+      "Gabriel",
+      "Daniel Rebain",
+      "Shrisudhan Govindarajan",
+      "Andrea Tagliasacchi"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "figueroa2027jade",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "JADE: Translucency Needs a Medium. Editable Subsurface Scattering on Radiant Foam",
+    "year": "2027",
+    "arxiv": "",
+    "authors": [
+      "Guillermo Figueroa Araneda",
+      "Hector Andrade-Loarca",
+      "Shrisudhan Govindarajan",
+      "Manny Ko",
+      "Andrea Tagliasacchi",
+      "Daniel Cremers"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "vora2027powercar",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "PowerCAR: Power Diagrams for Convex Approximate Reconstruction",
+    "year": "2027",
+    "arxiv": "",
+    "authors": [
+      "Aditya Vora",
+      "Maksim Vernikovskiy",
+      "Guangda Ji",
+      "Andrea Tagliasacchi",
+      "Shrisudhan Govindarajan",
+      "Hao Richard Zhang"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "safaee2027chop",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "CHOP: Convex Hierarchies for Optimal Partitioning",
+    "year": "2027",
+    "arxiv": "",
+    "authors": [
+      "Mehdi Safaee",
+      "Andrea Tagliasacchi",
+      "Leonid Sigal"
+    ]
+  },
+  {
+    "type": "arxiv",
+    "key": "goli2027curious",
+    "venue": "arXiv preprint",
+    "special": "arXiv",
+    "title": "How to be Curious: Episodic Context and Persistent Worlds are Necessary for 3D Exploration",
+    "year": "2027",
+    "arxiv": "",
+    "authors": [
+      "Lily Goli",
+      "Justin Kerr",
+      "Daniele Reda",
+      "Alec Jacobson",
+      "Andrea Tagliasacchi",
+      "Angjoo Kanazawa"
+    ]
+  },
+  {
     "type": "conference",
     "key": "shabanov2026freerangegaussians",
     "venue": "European Conference on Computer Vision (ECCV)",
