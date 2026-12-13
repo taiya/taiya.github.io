@@ -41,6 +41,7 @@
     "year": "2027",
     "arxiv": "https://arxiv.org/abs/2604.24994",
     "homepage": "https://powerfoam.github.io/",
+    "icon": "/pubs/govindarajan2027powerfoam.mov",
     "source": "https://github.com/theialab/powerfoam",
     "authors": [
       "Shrisudhan Govindarajan",
