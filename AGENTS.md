@@ -1,5 +1,15 @@
 # AGENTS.md
 
+## JSON data files (`data/*.json`)
+
+After editing any file in `data/`, validate it before committing:
+
+```bash
+python3 -c "import json; json.load(open('data/people.json'))" && echo "valid"
+```
+
+A trailing comma after the last element in an array or object is a common mistake that breaks the page silently.
+
 ## Local preview
 
 Run `make serve` (a plain `python3 -m http.server 8000`) and open http://localhost:8000. Run it in the background; do not add a `.claude/launch.json`.
