@@ -208,6 +208,9 @@
     "year": "2026",
     "arxiv": "https://arxiv.org/abs/2512.13796",
     "homepage": "https://lessvrong.com/cs/nexels/",
+    "icon": "/pubs/rong2026nexels.mov",
+    "source": "https://github.com/victor-rong/nexels",
+    "datasets": "https://www.dropbox.com/scl/fi/oqwi15avd80e0tt3cvy98/data.zip?rlkey=xcqi1klskg9petiwxs219ylov&st=a6gtrthj&dl=0",
     "authors": [
       "Victor Rong",
       "Jan Held",
