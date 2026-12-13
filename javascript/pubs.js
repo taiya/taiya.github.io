@@ -198,7 +198,15 @@ function make_pub(entry) {
   pub_info.appendChild(links);
 
   if (entry.pdf != undefined)     links.insertBefore(make_link(entry.pdf, "pdf"), links.firstChild);
-  if (entry.arxiv != undefined)   links.appendChild(make_link(entry.arxiv, "arxiv"));
+  if (entry.arxiv) {
+    links.appendChild(make_link(entry.arxiv, "arxiv"));
+  } else if (entry.type === 'arxiv') {
+    // Preprint without an arXiv link yet: plain, non-clickable placeholder.
+    const soon = document.createElement('li');
+    soon.className = 'publication_link';
+    soon.textContent = "arxiv (coming soon)";
+    links.appendChild(soon);
+  }
 
   // Bibtex toggle
   const bibtex_text = make_bibtex(entry);
