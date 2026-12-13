@@ -1,6 +1,23 @@
 [
   {
     "type": "arxiv",
+    "key": "vora2027powercar",
+    "venue": "arXiv preprint",
+    "special": "arXiv'27",
+    "title": "PowerCAR: Power Diagrams for Convex Approximate Reconstruction",
+    "year": "2027",
+    "homepage": "https://power-car.github.io/",
+    "authors": [
+      "Aditya Vora",
+      "Maksim (Max) Vernikovskiy",
+      "Guangda Ji",
+      "Andrea Tagliasacchi",
+      "Shrisudhan Govindarajan",
+      "Hao (Richard) Zhang"
+    ]
+  },
+  {
+    "type": "arxiv",
     "key": "shramko2027spaghetti",
     "venue": "arXiv preprint",
     "special": "arXiv'27",
