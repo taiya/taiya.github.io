@@ -6,7 +6,6 @@
     "special": "arXiv",
     "title": "OmniTAP: Point Tracking in 360° Video in the Wild",
     "year": "2027",
-    "arxiv": "",
     "authors": [
       "Yalda Foroutan",
       "Francesco Di Sario",
@@ -24,7 +23,6 @@
     "special": "arXiv",
     "title": "Pace Your Tokens: Efficient Embodied Search in Open-world Indoor Scenes",
     "year": "2027",
-    "arxiv": "",
     "authors": [
       "Maria Taktasheva",
       "Lily Goli",
@@ -99,7 +97,6 @@
     "special": "arXiv",
     "title": "Gazer: Generating Coherent Views around a Shared 360° Context",
     "year": "2027",
-    "arxiv": "",
     "authors": [
       "Lily Goli",
       "Aryan Mikaeili",
@@ -117,7 +114,6 @@
     "special": "arXiv",
     "title": "JADE: Translucency Needs a Medium. Editable Subsurface Scattering on Radiant Foam",
     "year": "2027",
-    "arxiv": "",
     "icon": "/pubs/figueroa2027jade.mov",
     "authors": [
       "Guillermo Figueroa Araneda",
@@ -135,7 +131,6 @@
     "special": "arXiv",
     "title": "PowerCAR: Power Diagrams for Convex Approximate Reconstruction",
     "year": "2027",
-    "arxiv": "",
     "authors": [
       "Aditya Vora",
       "Maksim Vernikovskiy",
@@ -152,7 +147,6 @@
     "special": "arXiv",
     "title": "CHOP: Convex Hierarchies for Optimal Partitioning",
     "year": "2027",
-    "arxiv": "",
     "homepage": "https://dev.xenology.ai/public/fd234d34",
     "icon": "/pubs/safaee2027chop.mov",
     "authors": [
@@ -168,7 +162,10 @@
     "special": "arXiv",
     "title": "How to be Curious: Episodic Context and Persistent Worlds are Necessary for 3D Exploration",
     "year": "2027",
-    "arxiv": "",
+    "arxiv": "https://arxiv.org/abs/2605.22814",
+    "homepage": "https://recuriosity.github.io/",
+    "source": "https://github.com/recuriosity/recuriosity",
+    "icon": "/pubs/goli2027curious.mov",
     "authors": [
       "Lily Goli",
       "Justin Kerr",
